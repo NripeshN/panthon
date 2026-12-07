@@ -295,7 +295,7 @@ def runGui(parser):
             first = first or widget
             widget.grid(column=1, row=row, sticky=_tkinter.W)
 
-            window._widgets[(option.dest, option.type)] = widget
+            window._widgets[option.dest, option.type] = widget
 
             default = defaults.get(option.dest)
             if default:
