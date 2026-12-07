@@ -1405,7 +1405,7 @@ def _set_key(password):
         t = (
             skbd0[d & 0x3F]
             | skbd1[((d >> 7) & 0x03) | ((d >> 8) & 0x3C)]
-            | skbd2[((d >> 15) & 0x3F)]
+            | skbd2[(d >> 15) & 0x3F]
             | skbd3[((d >> 21) & 0x0F) | ((d >> 22) & 0x30)]
         )
 

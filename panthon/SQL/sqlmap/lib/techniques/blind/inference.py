@@ -422,7 +422,7 @@ def bisection(
                         elif (
                             not lastCheck and numThreads == 1
                         ):  # not usable in multi-threading environment
-                            if charTbl[(len(charTbl) >> 1)] < ord(" "):
+                            if charTbl[len(charTbl) >> 1] < ord(" "):
                                 try:
                                     # favorize last char check if current value inclines toward 0
                                     position = charTbl.index(1)
